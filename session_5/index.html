@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script><!--defer waits until whole html loads in -->
+    <title>Boop</title>
+</head>
+<body>
+    <header>
+        <h1>Boop</h1>
+        <a href="">Recipes</a> <!-- anchor tags are links -->
+        <a href="">About us</a>
+        <a href="">Contact</a>
+    </header>
+    <main>
+        <h2>My Favourite Recipes</h2>
+        <form><!--JS is going to interact with the form, not HTML-->
+            <p>Add new recipe:</p>
+            <label for="name">Name: </label><!--for and id attribute are the same to connect them both-->
+            <input type="text" name="name" id="name">
+            <br>
+            <label for="cuisine">Cuisine: </label><!--for and id attribute are the same to connect them both-->
+            <input type="text" name="cuisine" id="cuisine">
+            <br>
+            <label for="time">Time: </label><!--for and id attribute are the same to connect them both-->
+            <input type="text" name="time" id="time">
+            <br>
+            <label for="ingredients">Ingredients (put new ingredients on new line):</label>
+            <textarea name="ingredients" id="ingredients"></textarea>
+            <br>
+            <label for="steps">Steps (each step on a new line):</label>
+            <textarea name="steps" id="steps"></textarea>
+            <br>
+            <input type="submit" value="Add new recipe">
+        </form>
+        <ul id="recipe-list">
+
+
+            
+            <li>hmm</li>
+        </ul>
+    </main>
+    <footer>
+        <a href="">About us</a>
+        <a href="">Contact</a>
+        <a href="">Terms of Use</a>
+    </footer>
+</body>
+</html>
+<!-- port:5500 -->
